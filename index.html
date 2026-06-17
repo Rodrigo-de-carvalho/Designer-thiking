@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vision Finance — Controle financeiro para estudantes</title>
+  <meta name="description" content="Gerenciador financeiro simples e inteligente para estudantes. Controle de gastos, metas, relatórios e educação financeira." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;1,700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%233b82f6'/><circle cx='50' cy='50' r='26' fill='none' stroke='white' stroke-width='8'/><circle cx='50' cy='50' r='9' fill='white'/></svg>" />
+</head>
+<body>
+
+  <!-- ============================================================
+       TELA 1 — APRESENTAÇÃO
+       ============================================================ -->
+  <section id="screen-intro" class="screen active">
+    <div class="intro">
+      <nav class="intro-nav">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z" stroke="white" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="12" r="3" fill="white"/></svg>
+          </span>
+          <span class="brand-text"><b>Vision Finance</b><span>Controle inteligente</span></span>
+        </div>
+        <button class="btn primary" id="intro-start-top">Entrar</button>
+      </nav>
+
+      <div class="intro-body">
+        <div class="intro-hero">
+          <span class="intro-eyebrow">✨ Feito para a vida de estudante</span>
+          <h1>Suas finanças<br/>com <span class="grad">clareza total.</span></h1>
+          <p class="lead">
+            Na Vision Finance, entendemos que controlar gastos e acompanhar as finanças do dia a dia
+            pode ser um desafio. Criamos uma solução simples e visual para você monitorar seus gastos,
+            planejar metas e tomar decisões com mais segurança.
+          </p>
+          <div class="intro-cta">
+            <button class="btn primary lg" id="intro-start">Começar agora →</button>
+            <button class="btn lg" id="intro-learn">Conhecer recursos</button>
+          </div>
+          <div class="intro-stats">
+            <div class="stat"><b class="grad serif">37,5%</b><span>dos estudantes não controlam suas finanças*</span></div>
+            <div class="stat"><b class="serif">100%</b><span>gratuito e sem complicação</span></div>
+            <div class="stat"><b class="serif">0</b><span>conhecimento prévio necessário</span></div>
+          </div>
+        </div>
+
+        <div class="intro-visual">
+          <div class="float-card">
+            <div class="fc-top">
+              <span class="fc-label">Saldo atual</span>
+              <span class="brand-mark" style="width:30px;height:30px;border-radius:9px;"><svg viewBox="0 0 24 24" fill="none"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z" stroke="white" stroke-width="2.2" stroke-linejoin="round"/><circle cx="12" cy="12" r="3" fill="white"/></svg></span>
+            </div>
+            <div class="fc-balance">R$ 1.842<span style="color:var(--text-3);font-size:0.5em;">,50</span></div>
+            <div class="fc-sub">↑ Você economizou R$ 320 este mês</div>
+            <div class="fc-bars">
+              <i style="height:40%;animation-delay:.0s"></i>
+              <i style="height:65%;animation-delay:.1s"></i>
+              <i style="height:45%;animation-delay:.2s"></i>
+              <i style="height:80%;animation-delay:.3s"></i>
+              <i style="height:55%;animation-delay:.4s"></i>
+              <i style="height:90%;animation-delay:.5s"></i>
+              <i style="height:70%;animation-delay:.6s"></i>
+            </div>
+            <div class="row" style="justify-content:space-between;font-size:12px;color:var(--text-3)">
+              <span>Seg</span><span>Ter</span><span>Qua</span><span>Qui</span><span>Sex</span><span>Sáb</span><span>Dom</span>
+            </div>
+          </div>
+          <div class="float-pill one">
+            <span class="fp-ic" style="background:var(--positive-soft)">🎯</span>
+            <span>Meta do notebook: 72%</span>
+          </div>
+          <div class="float-pill two">
+            <span class="fp-ic" style="background:var(--negative-soft)">🍔</span>
+            <span>Alimentação: R$ 240</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="intro-features" id="intro-features">
+        <div class="intro-features-grid">
+          <div class="feature">
+            <div class="f-ic">💸</div>
+            <h3>Controle de gastos</h3>
+            <p>Registre cada receita e despesa em segundos e veja para onde seu dinheiro está indo.</p>
+          </div>
+          <div class="feature">
+            <div class="f-ic">🎯</div>
+            <h3>Metas financeiras</h3>
+            <p>Defina objetivos, acompanhe o progresso e realize seus sonhos com planejamento.</p>
+          </div>
+          <div class="feature">
+            <div class="f-ic">📊</div>
+            <h3>Relatórios visuais</h3>
+            <p>Gráficos claros mostram seus hábitos de consumo mês a mês, sem planilhas complicadas.</p>
+          </div>
+          <div class="feature">
+            <div class="f-ic">📚</div>
+            <h3>Educação financeira</h3>
+            <p>Dicas práticas e calculadora 50/30/20 para você aprender a cuidar do seu dinheiro.</p>
+          </div>
+        </div>
+      </div>
+      <div class="intro-foot">
+        * Dado da pesquisa de Design Thinking realizada com estudantes da UniJorge. &nbsp;·&nbsp; Vision Finance — protótipo acadêmico.
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       TELA 2 — CONSULTA (onboarding)
+       ============================================================ -->
+  <section id="screen-consulta" class="screen">
+    <div class="consulta">
+      <div class="consulta-card">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z" stroke="white" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="12" r="3" fill="white"/></svg></span>
+          <span class="brand-text"><b>Vision Finance</b><span>Consulta financeira</span></span>
+        </div>
+        <h2>Vamos começar 👋</h2>
+        <p class="sub">Conte um pouco sobre você para montarmos seu painel financeiro personalizado.</p>
+
+        <form id="consulta-form">
+          <div class="field">
+            <label for="c-nome">Seu nome</label>
+            <input class="input" type="text" id="c-nome" placeholder="Ex.: Maria Silva" autocomplete="name" required />
+          </div>
+          <div class="field" style="margin-top:18px">
+            <label for="c-saldo">Quanto você tem hoje (saldo no banco)</label>
+            <div class="input-money">
+              <span class="cur">R$</span>
+              <input class="input" type="text" id="c-saldo" inputmode="decimal" placeholder="0,00" required />
+            </div>
+            <p class="consulta-hint">Não se preocupe, esse valor fica salvo apenas no seu navegador. Você pode alterar depois.</p>
+          </div>
+          <button class="btn primary block lg" type="submit" style="margin-top:26px">Acessar meu painel →</button>
+        </form>
+        <button class="btn ghost block" id="consulta-back" style="margin-top:10px">← Voltar</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       TELA 3 — APP (painel)
+       ============================================================ -->
+  <section id="screen-app" class="screen">
+    <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+    <div class="app-shell">
+      <!-- SIDEBAR -->
+      <aside class="sidebar" id="sidebar">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z" stroke="white" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="12" r="3" fill="white"/></svg></span>
+          <span class="brand-text"><b>Vision Finance</b><span>Painel</span></span>
+        </div>
+
+        <div class="nav-label">Menu</div>
+        <button class="nav-item active" data-view="dashboard">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>
+          Visão geral
+        </button>
+        <button class="nav-item" data-view="gastos">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          Controle de gastos
+        </button>
+        <button class="nav-item" data-view="metas">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></svg>
+          Metas financeiras
+        </button>
+        <button class="nav-item" data-view="contas">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 2h12l4 4v16l-3-2-3 2-3-2-3 2-3-2V2z"/><path d="M8 7h8M8 11h8M8 15h5"/></svg>
+          Contas a pagar
+          <span class="nav-badge hidden" id="badge-contas">0</span>
+        </button>
+        <button class="nav-item" data-view="relatorios">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 3v18h18"/><path d="M7 14l3-4 3 3 4-6"/></svg>
+          Relatórios
+        </button>
+        <button class="nav-item" data-view="educacao">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M21 7v6M7 9v5c0 1 2 3 5 3s5-2 5-3V9"/></svg>
+          Educação financeira
+        </button>
+
+        <div class="sidebar-foot">
+          <button class="nav-item" id="btn-theme">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4 12H2M22 12h-2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></svg>
+            <span id="theme-label">Modo claro</span>
+          </button>
+          <button class="nav-item" id="btn-reset">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+            Recomeçar do zero
+          </button>
+          <div class="user-chip" style="margin-top:8px">
+            <span class="avatar" id="user-avatar">?</span>
+            <span class="u-info"><b id="user-name">Estudante</b><span>Bem-vindo(a) de volta</span></span>
+          </div>
+        </div>
+      </aside>
+
+      <!-- MAIN -->
+      <main class="main">
+        <header class="topbar">
+          <button class="icon-btn menu-toggle" id="menu-toggle" aria-label="Menu">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+          </button>
+          <div class="col">
+            <div class="page-title" id="page-title">Visão geral</div>
+            <div class="page-sub" id="page-sub">Resumo das suas finanças</div>
+          </div>
+          <div class="spacer"></div>
+          <button class="btn primary" id="btn-new-tx">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+            Nova movimentação
+          </button>
+        </header>
+
+        <!-- VIEWS -->
+        <div id="view-dashboard" class="view"></div>
+        <div id="view-gastos" class="view hidden"></div>
+        <div id="view-metas" class="view hidden"></div>
+        <div id="view-contas" class="view hidden"></div>
+        <div id="view-relatorios" class="view hidden"></div>
+        <div id="view-educacao" class="view hidden"></div>
+      </main>
+    </div>
+
+    <button class="fab" id="fab-new" aria-label="Nova movimentação">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14"/></svg>
+    </button>
+  </section>
+
+  <!-- containers para modais e toasts -->
+  <div id="modal-root"></div>
+  <div class="toast-wrap" id="toast-root"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
